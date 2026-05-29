@@ -1,0 +1,9 @@
+[package]
+name = "rodecore"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hidapi = {version = "2.6.5", default-features = false, features = ["linux-native"]}
+thiserror = {workspace = true}
+serde = {workspace = true}
